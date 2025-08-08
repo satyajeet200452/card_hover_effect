@@ -1,0 +1,138 @@
+/* h2{
+    display: inline;
+    background-color: rgb(50, 87, 119);
+} */
+/* display specified 
+whether the element will go in inline lement or block element */
+
+/* span{
+display:block;
+background-color: yellow;
+} */
+
+
+
+/* inline-block element -> its used because 
+div did not accept inline ,in this margin and padding not works*/
+
+/* in this css will not apply 
+becouse div will not accept inline with margin,padding and color  */
+/* div{
+    background-color: aqua;
+    height: 200px;
+    width: 200px;
+    margin: 5px;
+    border: 2px solid black;
+    display: inline;
+
+} */
+
+/* its called apha it makes color more 
+beutiful and attractive and the value ranges from 0 to 1 */
+/* div{
+    background-color: rgba(25, 230, 110, 0.514);
+    height: 200px;
+    width: 200px;
+    margin: 5px;
+    border: 2px solid black;
+    display: inline-block;
+   
+
+} */
+
+/* opacity is used to hidden somthing like heading or box
+and it ranges from 0 to 1 */
+
+/* css transition */
+ /* .tran:hover{
+   
+    transition-duration: 2s; 
+    margin-top:400px;
+    border-radius: 50%;
+    background-color: rgba(9, 255, 0, 0.445);
+    
+   
+} 
+.tran{
+
+ transition: margin-top 2s, ease-in-out 0.2s;
+  background-color: rgba(0, 225, 255, 0.623);
+    height: 200px;
+    width: 200px;
+    margin: 0 auto;
+    border: 2px solid black;
+    display: block;
+} */
+/* margin:0 auto is align box to the center and it will only work if 
+the display is in block  */
+
+
+/* CSS TRANSFORM */
+ /* .transf:hover{
+   
+    margin-top:400px;
+    border-radius: 50%;
+    background-color: rgba(9, 255, 0, 0.445);
+ } */
+ 
+/* .transf{
+
+ transform:rotate(45deg);
+ transform:translate(400px , 600px); 
+  background-color: rgba(0, 225, 255, 0.623);
+    height: 100px;
+    width: 200px;
+    margin: 0 auto;
+    border: 2px solid black;
+    display: block;
+
+} */
+/* translate is for x axis and y axis */
+
+
+/* background image */
+/* #bg{
+    background-color: rgba(0, 128, 0, 0.575) ;
+    height: 900px;
+    width: 1300px;
+   
+    border: 2px solid black;
+    background-image:url("bg.jpg");
+    background-size: cover;
+    color:rgba(14, 15, 14, 0.973)
+    
+} */
+/* background-size: cover is used to cover the whole box with image and two 
+more properties it has contain and auto(will blur image */
+
+
+
+/* card hover effect */
+.card{
+    height: 220px;
+    width: 200px;
+    border:solid 2px black;
+    display: inline-block;
+    margin: 15px;
+    border-radius: 5px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.603);
+    
+}
+
+img{
+    width: 100%;
+    border-radius: 5px 5px 0 0;
+    
+}
+.desc{
+    padding: 0 2px 0 2px;
+    
+    font-size: 17px;
+    color: black;
+}
+
+.card:hover{
+    transform: scale(1.1);
+    box-shadow: 8px 8px 16px rgba(73, 202, 101, 0.603);
+    transition: all 0.5s ease-in-out;
+}
